@@ -1,0 +1,6 @@
+{
+  "name": "abdullah pc",
+  "description": "Custom high-performance PC parts store and interactive system builder with 3D background, Arabic/English support, wattage calculation, and compatibility checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
